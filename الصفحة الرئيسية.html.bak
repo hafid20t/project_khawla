@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/css1.css">
+    <link rel="stylesheet" href="../CSS/bootstrap.css">
+    <link rel="icon" type="image/png" href="">
+	<title>clinc dentals</title>
+</head>
+
+
+  <header>
+   
+    <h1>PRIME DENTAL</h1>
+    <div class="content">
+    
+    <h2>Where Smile begin</h2>
+
+    <p>حيث تبدأ ابتسامتك</p>
+  </div>
+
+  <nav>
+   <a href="الصفحة الرئيسية.html"> الصفحة الرئيسية  </a>
+   <a href="صفحة الخدمات.html">خدماتنا</a>
+   <a href="حجز موعد.html">احجز موعد</a>
+   <a href="تواصل معنا.html">تواصل معنا</a>
+   <a href="تسجيل الدخول.html">تسجيل الدخول</a>
+  </nav> 
+
+</header>
+<div></div>
+<body>	
+<footer>
+    <p>PRIME DENTAL  © 2025</p>
+  </footer>
+</body>
+</html>

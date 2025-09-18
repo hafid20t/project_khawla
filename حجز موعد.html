@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>حجز موعد</title>
+  <link rel="stylesheet" href="../CSS/bootstrap.css">
+  <link rel="stylesheet" href="../CSS/css1.css">
+</head>
+
+<body>
+  <div class="container">
+    <div claas="time">
+    <h2 class="mm">حجز موعد</h2>
+
+    <div class="hours">
+      <p ><strong>أوقات الدوام:</strong></p>
+      <p>من الأحد - إلى الخميس:<br> 9:00 صباحًا - 5:00 مساءً</p>
+      <p>الجمعة والسبت: إجازة</p>
+    </div>
+</div>
+    <form>
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">رقم الهاتف</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="date">تاريخ الموعد</label>
+      <input type="date" id="date" name="date" required >
+
+      <label for="time">الوقت</label>
+      <input type="time" id="time" name="time" required >
+
+      <button type="submit">إرسال الطلب</button>
+    </form>
+    
+  </div>
+</body>
+</html>

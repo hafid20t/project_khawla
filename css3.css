@@ -1,0 +1,50 @@
+body {
+  /* font-family: "Tahoma", sans-serif; */
+  background: #cae8e8db;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.contact {
+  margin: 50px auto;
+}
+
+.contact h2 {
+  color: #329aa8a1;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: #329aa8a1;
+  margin-bottom: 20px;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact li {
+  margin: 12px 0;
+}
+
+.contact a { 
+  text-decoration: none;
+  font-size: 18px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #00688b99;
+}
+
+.contact i {
+  margin-left: 8px;
+  font-size: 20px;
+}
+.change{
+  border-radius:#00688b99 ;
+  color: #00688b99;
+}
